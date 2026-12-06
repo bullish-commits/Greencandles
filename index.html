@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<title>서영 마켓</title>
+<title>Greencandles Market Desk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -27,6 +27,8 @@ a{color:inherit}
 .bar{max-width:760px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;align-items:end;gap:10px}
 .bar h1{margin:0;font-size:26px;font-weight:900;letter-spacing:-.03em;line-height:1}
 .bar h1 i{font-style:normal;color:var(--hot)}
+.bar h1 .sub{display:block;margin-top:4px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.live .lk{display:flex;flex-wrap:wrap;gap:8px;margin:0 2px}.live .lk a{padding:9px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:14px;text-decoration:none}
 .bar small{color:var(--mute);font-size:12.5px;white-space:nowrap}
 .tape{max-width:760px;margin:10px auto 0;padding:0 16px;display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;font-size:13.5px}
 .tape::-webkit-scrollbar{display:none}
@@ -42,13 +44,13 @@ a{color:inherit}
 .tabs button:focus-visible{outline:3px solid var(--hot);outline-offset:-3px}
 </style>
 <style>
-.lv h3{margin:18px 6px 8px;font-size:15px;font-weight:800}
-.lv .w{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.lv .w.ov{height:470px}.lv .w.hm{height:520px}.lv .w.tk{min-height:46px}
-.lv .lvn{margin:8px 6px;font-size:12.5px;color:var(--mute)}
+.live h3{margin:18px 6px 8px;font-size:15px;font-weight:800}
+.live .w{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.live .w.ov{height:470px}.live .w.hm{height:520px}.live .w.tk{min-height:46px}
+.live .lvn{margin:8px 6px;font-size:12.5px;color:var(--mute)}
 </style>
 <header class="top">
-  <div class="bar"><h1>서영 마켓<i>.</i></h1><small id="upd"></small></div>
+  <div class="bar"><h1>Greencandles<i>.</i><span class="sub">Market Desk</span></h1><small id="upd"></small></div>
   <div class="seg" role="group" aria-label="시장"><button type="button" data-m="kr" aria-pressed="true">한국</button><button type="button" data-m="us" aria-pressed="false">미국</button></div>
   <div class="tape" id="tape" aria-label="지수"></div>
   <div class="tabs" role="tablist">
@@ -165,7 +167,7 @@ function feed(){
   const cat=f=>f.c==='시장'?mkt:(f.c||(f.tags.includes('매크로')?'매크로':'뉴스'));
   if(tag==='한국'||tag==='미국')tag=mkt;
   const list=M.feed.filter(f=>tag==='전체'||cat(f)===tag).sort((a,b)=>b.t.localeCompare(a.t));
-  const v=M.view; let day='', h=(v&&tag==='전체')?`<section class="view"><div class="vh"><span>서영 마켓 뷰 · 참고용</span><span class="num">${esc(v.t.slice(5,16).replace('-','/'))}</span></div><h2>${esc(v.stance)}</h2><p>${esc(v.body)}</p><b>이유</b>${vr(v.reasons)}<b>이렇게 되면 뷰를 바꿈</b>${vw(v.wrong)}${v.talk?`<p class="tk">${esc(v.talk)}</p>`:''}${v.check?`<p class="ck">직전 뷰 점검: ${esc(v.check)}</p>`:''}</section>`:'';
+  const v=M.view; let day='', h=(v&&tag==='전체')?`<section class="view"><div class="vh"><span>데스크 뷰 · 참고용</span><span class="num">${esc(v.t.slice(5,16).replace('-','/'))}</span></div><h2>${esc(v.stance)}</h2><p>${esc(v.body)}</p><b>이유</b>${vr(v.reasons)}<b>이렇게 되면 뷰를 바꿈</b>${vw(v.wrong)}${v.talk?`<p class="tk">${esc(v.talk)}</p>`:''}${v.check?`<p class="ck">직전 뷰 점검: ${esc(v.check)}</p>`:''}</section>`:'';
   h+=`<div class="chips" role="group" aria-label="키워드">${tags.map(t=>`<button type="button" data-t="${esc(t)}" aria-pressed="${t===tag}">${esc(t)}</button>`).join('')}</div>`;
   if(!tags.includes(tag)){tag='전체';return feed()}
   if(!list.length)h+='<p class="empty">이 키워드의 소식이 없어요.</p>';
@@ -222,9 +224,9 @@ function tape(){
 }
 
 const TV={
- kr:{tape:[["KRX:KOSPI","코스피"],["KRX:KOSDAQ","코스닥"],["FX_IDC:USDKRW","원/달러"],["KRX:005930","삼성전자"],["KRX:000660","SK하이닉스"],["FOREXCOM:NSXUSD","나스닥100"],["NASDAQ:NVDA","엔비디아"]],
-  tabs:[["국내",[["KRX:KOSPI","코스피"],["KRX:KOSDAQ","코스닥"],["KRX:005930","삼성전자"],["KRX:000660","SK하이닉스"]]],["환율·금리",[["FX_IDC:USDKRW","원/달러"],["FX_IDC:JPYKRW","원/엔"],["TVC:US10Y","미국채 10년"],["TVC:DXY","달러인덱스"]]],["원자재",[["OANDA:XAUUSD","금"],["TVC:USOIL","WTI"],["BITSTAMP:BTCUSD","비트코인"]]]],
-  heat:"AllKR"},
+ kr:{tape:[["FX_IDC:USDKRW","원/달러"],["AMEX:EWY","한국ETF(EWY)"],["NASDAQ:SOXX","반도체ETF"],["NASDAQ:NVDA","엔비디아"],["NASDAQ:MU","마이크론"],["FOREXCOM:NSXUSD","나스닥100"],["OANDA:XAUUSD","금"]],
+  tabs:[["환율",[["FX_IDC:USDKRW","원/달러"],["FX_IDC:JPYKRW","원/엔"],["FX_IDC:CNYKRW","원/위안"],["TVC:DXY","달러인덱스"]]],["한국 연동",[["AMEX:EWY","한국 ETF(EWY, 미국 상장)"],["NASDAQ:SOXX","미국 반도체 ETF"],["NASDAQ:MU","마이크론(메모리)"],["NYSE:TSM","TSMC ADR"],["NASDAQ:NVDA","엔비디아"]]],["금리·원자재",[["TVC:US10Y","미국채 10년"],["OANDA:XAUUSD","금"],["TVC:USOIL","WTI"],["BITSTAMP:BTCUSD","비트코인"]]]],
+  heat:null},
  us:{tape:[["FOREXCOM:SPXUSD","S&P500"],["FOREXCOM:NSXUSD","나스닥100"],["FOREXCOM:DJI","다우"],["NASDAQ:SOXX","반도체ETF"],["NASDAQ:NVDA","엔비디아"],["TVC:US10Y","미국채10년"],["TVC:DXY","달러인덱스"],["OANDA:XAUUSD","금"],["TVC:USOIL","WTI"],["BITSTAMP:BTCUSD","비트코인"]],
   tabs:[["지수",[["FOREXCOM:SPXUSD","S&P500"],["FOREXCOM:NSXUSD","나스닥100"],["FOREXCOM:DJI","다우"],["AMEX:IWM","러셀2000(IWM)"],["NASDAQ:SOXX","반도체(SOXX)"]]],["빅테크",[["NASDAQ:NVDA","엔비디아"],["NASDAQ:MSFT","마이크로소프트"],["NASDAQ:AAPL","애플"],["NASDAQ:GOOGL","알파벳"],["NASDAQ:AMZN","아마존"],["NASDAQ:META","메타"],["NASDAQ:AVGO","브로드컴"]]],["금리·달러",[["TVC:US02Y","미국채 2년"],["TVC:US10Y","미국채 10년"],["TVC:DXY","달러인덱스"],["FX_IDC:USDKRW","원/달러"]]],["원자재",[["OANDA:XAUUSD","금"],["TVC:USOIL","WTI"],["BITSTAMP:BTCUSD","비트코인"]]]],
   heat:"SPX500"}};
@@ -232,10 +234,10 @@ const dark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dar
 function tvw(el,name,cfg){const box=document.createElement('div');box.className='tradingview-widget-container';box.style.height='100%';box.innerHTML='<div class="tradingview-widget-container__widget" style="height:100%"></div>';const sc=document.createElement('script');sc.src='https://s3.tradingview.com/external-embedding/embed-widget-'+name+'.js';sc.async=true;sc.textContent=JSON.stringify(cfg);box.appendChild(sc);el.appendChild(box)}
 function live(){
   const c=TV[mk],th=dark()?'dark':'light';
-  main.innerHTML=`<div class="lv"><div class="w tk" id="w1"></div><h3>주요 시세</h3><div class="w ov" id="w2"></div><h3>${mk==='kr'?'한국':'미국 S&P500'} 히트맵</h3><div class="w hm" id="w3"></div><p class="lvn">TradingView 제공 시세예요. 종목·거래소에 따라 몇 분 늦을 수 있고, 히트맵은 초록이 상승·빨강이 하락(미국식 색)이에요. 수급·섹터 원인과 뷰는 다른 탭에 하루 네 번 업데이트돼요.</p></div>`;
+  main.innerHTML=`<div class="live"><div class="w tk" id="w1"></div><h3>주요 시세</h3><div class="w ov" id="w2"></div>${c.heat?`<h3>미국 S&P500 히트맵</h3><div class="w hm" id="w3"></div>`:`<h3>국내 시세 바로가기</h3><p class="lvn">무료 차트 위젯은 한국거래소(KRX) 시세를 제공하지 않아서, 코스피·코스닥·개별 종목은 아래에서 바로 확인하세요.</p><div class="lk"><a href="https://m.stock.naver.com/domestic/index/KOSPI/total" target="_blank" rel="noopener">네이버 코스피</a><a href="https://m.stock.naver.com/domestic/index/KOSDAQ/total" target="_blank" rel="noopener">네이버 코스닥</a><a href="https://finance.daum.net/domestic" target="_blank" rel="noopener">다음 국내증시</a><a href="https://finance.daum.net/domestic/sectors" target="_blank" rel="noopener">다음 업종별 시세</a></div>`}<p class="lvn">TradingView 제공 시세예요. 종목에 따라 몇 분 늦을 수 있고, 히트맵은 초록이 상승·빨강이 하락(미국식 색)이에요. 수급·섹터 원인과 뷰는 다른 탭에 하루 네 번 업데이트돼요.</p></div>`;
   tvw($('#w1'),'ticker-tape',{symbols:c.tape.map(([s,t])=>({proName:s,title:t})),showSymbolLogo:false,isTransparent:true,displayMode:'compact',colorTheme:th,locale:'kr'});
   tvw($('#w2'),'market-overview',{colorTheme:th,dateRange:'1D',showChart:true,locale:'kr',width:'100%',height:'100%',isTransparent:true,showSymbolLogo:true,showFloatingTooltip:true,tabs:c.tabs.map(([t,ss])=>({title:t,symbols:ss.map(([s,d])=>({s,d}))}))});
-  tvw($('#w3'),'stock-heatmap',{exchanges:[],dataSource:c.heat,grouping:'sector',blockSize:'market_cap_basic',blockColor:'change',locale:'kr',colorTheme:th,hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:'100%',height:'100%'});
+  if(c.heat)tvw($('#w3'),'stock-heatmap',{exchanges:[],dataSource:c.heat,grouping:'sector',blockSize:'market_cap_basic',blockColor:'change',locale:'kr',colorTheme:th,hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:'100%',height:'100%'});
 }
 const V={live,feed,cal,flow,idx};
 function show(v,m){if(m&&D[m])mk=m;M=D[mk];tape();document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mk));view=V[v]?v:'feed';document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===view));V[view]();main.insertAdjacentHTML('beforeend','<p class="disc">개인 공부용 정리입니다. 투자 권유 자료가 아닙니다.</p>');const hh=mk+'-'+view;if(location.hash.slice(1)!==hh)history.replaceState(null,'','#'+hh)}
