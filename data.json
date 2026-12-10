@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-10 15:59",
+ "updated": "2026-12-11 07:25",
  "kr": {
   "feed": [
+   {
+    "t": "2026-12-11 07:20",
+    "c": "매크로",
+    "tags": [
+     "한국",
+     "매크로"
+    ],
+    "h": "오늘 코스피 체크: 뉴욕 3% 급락 후 5,300선 공방, 원/달러 1,327원선, 정기변경 적용일",
+    "s": [
+     "어제 코스피 5,351.09(+1.71%), 외국인 −4,605억으로 5거래일 연속 매도(EBN)",
+     "원/달러 전일 주간 종가 1,321.20원, 뉴욕장 후반 1,327원선(OBC) / 코스피200 야간선물 종가는 미확인",
+     "오늘 KOSPI200·코스닥150 정기변경 적용(새 산업분류 첫 반영), 12월 1~10일 수출입, 엔키화이트햇 상장, 미 임시예산 만료 시한"
+    ],
+    "pb": "오늘 약세 출발은 미국 영향이 크고, 종가 무렵 정기변경 매매로 출렁일 수 있어 장 막판 움직임은 방향 신호로 보지 말자고 안내",
+    "src": [
+     [
+      "EBN",
+      "https://www.ebn.co.kr/news/articleView.html?idxno=1734384"
+     ],
+     [
+      "OBC 더원방송",
+      "https://www.theonetv.kr/news/articleView.html?idxno=257272"
+     ]
+    ]
+   },
    {
     "t": "2026-12-10 15:42",
     "c": "시장",
@@ -821,32 +846,6 @@
       "https://www.blockmedia.co.kr/archives/1176223"
      ]
     ]
-   },
-   {
-    "t": "2026-12-08 11:50",
-    "c": "뉴스",
-    "tags": [
-     "AI",
-     "조선·방산",
-     "한국"
-    ],
-    "h": "빅웨이브로보틱스, 삼성중공업에 휴머노이드·피지컬 AI 플랫폼 공급 발표에 상한가",
-    "s": [
-     "빅웨이브로보틱스 상한가(11:50, 24,600원), 같은 시각 코스닥 상한가 5개(버넥트·코난테크놀로지·인스피언·카페24 포함)",
-     "코난테크놀로지·인스피언은 AI 에이전트 테마로 상한가(11:15 KRX 기준)",
-     "한국거래소의 시총 미달 관리종목 기준에 이익 요건 추가 방안이 거론되며 저시총주 강세도 겹침"
-    ],
-    "pb": "테마성 상한가는 근거(공급계약 규모·실적)를 먼저 확인하도록 안내",
-    "src": [
-     [
-      "중기이코노미 12:03",
-      "https://www.junggi.co.kr/news/articleView.html?idxno=38814"
-     ],
-     [
-      "뉴스티앤티 11:32",
-      "https://www.newstnt.com/news/articleView.html?idxno=732872"
-     ]
-    ]
    }
   ],
   "cal": [
@@ -1158,60 +1157,60 @@
    ]
   },
   "view": {
-   "t": "2026-12-10 15:50",
-   "stance": "만기는 넘겼지만 외국인 5일째 매도 — 미국 CPI 확인 전까지 중립, 5,300선 지지 여부가 기준",
-   "body": "오늘 +1.71%는 반도체 대형주와 만기 차익 프로그램 매수(+1.92조)가 만든 상승이고, 외국인은 4,605억을 팔았습니다. 오늘 밤 미국 11월 CPI와 내일 정기변경 적용 이후 외국인 매도가 멈추는지가 내일 방향을 정할 변수입니다.",
+   "t": "2026-12-11 07:20",
+   "stance": "간밤 뉴욕 3% 급락 — 5,300선 지지 확인 전까지 방어적 관망",
+   "body": "미국이 AI 자금 우려와 매파 연준에 3% 안팎 급락해 오늘 코스피는 약세 출발, 5,300선 공방이 예상됩니다(OBC·EBN). 외국인 6일째 매도 여부와 정기변경 종가 수급이 오늘 장의 핵심입니다.",
    "reasons": [
     {
      "k": "악재",
      "steps": [
-      "코스피 외국인 −4,605억, 12/4부터 5거래일 연속 순매도(이투데이)",
-      "갭상승 구간마다 외국인이 차익을 챙기며 장중 고점 대비 약 95p 반납",
-      "반등이 나와도 위로 끌어올릴 주체가 기관·프로그램뿐",
-      "외국인 매도가 멈추기 전엔 추세 반등으로 보기 어려움"
+      "뉴욕 나스닥 −3.03%, 엔비디아 −5.46%·마이크론 −3.97%·샌디스크 −8.54%(이투데이)",
+      "국내 반도체 대형주에 그대로 매도 압력",
+      "외국인 5거래일 연속 순매도(어제 −4,605억) 흐름이 이어질 가능성",
+      "어제 +1.71% 상승분 상당 부분을 반납하며 5,300선 시험"
      ],
-     "act": "내일 오전 외국인 현물 순매수 전환 여부와 삼성전자·SK하이닉스 수급을 먼저 확인"
+     "act": "삼성전자·SK하이닉스 시초가 갭과 외국인 6거래일째 매도 여부를 먼저 확인"
     },
     {
      "k": "변수",
      "steps": [
-      "오늘 밤 22:30 미국 11월 CPI(컨센서스 헤드라인 3.7%·근원 2.9%), Fed는 9일 25bp 인상·내년 2회 추가 시사",
-      "예상 상회 시 미 금리 상승 → 반도체·성장주 밸류 부담",
-      "예상 하회 시 오늘 반납한 갭상승분 재시도 여지",
-      "내일 시초가는 CPI에 크게 좌우"
+      "오늘 KOSPI200·코스닥150 정기변경 적용, 새 산업분류 첫 반영(OBC)",
+      "종가 동시호가에 편출입 종목 패시브 매매 집중",
+      "장 막판 개별 종목·지수가 급변할 수 있음",
+      "막판 움직임은 방향 신호가 아닌 수급 잡음"
      ],
-     "act": "CPI 결과와 야간선물·SOX 흐름으로 내일 시초가 방향을 가늠"
+     "act": "삼성전기(비중 확대)·삼성SDI·LG전자(편출) 등 편출입 종목은 종가 변동을 따로 봄"
     },
     {
      "k": "받침",
      "steps": [
-      "반도체 업종 +2.77%, 삼성전자 거래대금 4.6조로 대형주에 매수 집중(위키트리·블록미디어)",
-      "거래대금도 19.9조로 연중 최저권(9일 12.1조)에서 회복",
-      "한은 국고채 단순매입·장기물 발행 축소로 금리도 내려가는 중",
-      "급락 시 대기 매수가 받칠 여건은 남아 있음"
+      "TSMC 11월 매출 +63.5%·브로드컴 FY27 AI 목표 1,250억달러 상향(OBC·EBN)",
+      "AI 반도체 수요 지표는 여전히 견조",
+      "미국 급락 원인이 수요보다 자금·금리 쪽이라는 해석 가능",
+      "원/달러도 1,320원대로 급등하지 않아 저가 매수 유입 여지"
      ],
-     "act": "5,300선을 하단 기준으로, 반도체 대형주가 오늘 상승분을 지키는지 봄"
+     "act": "국내 반도체 낙폭이 미국 반도체(−4~8%)보다 작은지 비교"
     }
    ],
    "wrong": [
     {
-     "if": "미국 CPI 예상 하회 + 내일 외국인 현물 순매수 전환",
-     "so": "5일 연속 매도가 끝나고 FOMC 이후 복귀 흐름이 시작",
-     "then": "반도체 중심 반등 지속 관점으로 상향"
+     "if": "코스피 5,300선 이탈 후 회복 실패",
+     "so": "외국인 매도와 정기변경 수급이 겹쳐 수급 공백",
+     "then": "관망 → 방어 업종 점검 관점으로 낮춤"
     },
     {
-     "if": "CPI 예상 상회로 미 10년물 5% 돌파, 코스피 5,300 이탈",
-     "so": "오늘 상승이 만기 수급에 기댄 일시 반등이었다는 뜻",
-     "then": "관망·방어 업종 점검 관점으로 낮춤"
+     "if": "외국인 현물 순매수 전환 + 반도체 낙폭 축소",
+     "so": "미국 급락을 이미 일부 반영",
+     "then": "중립으로 상향"
     },
     {
-     "if": "정기변경 적용일(11일) 편출입 종목 급변으로 지수 출렁",
-     "so": "방향 신호가 아닌 수급 잡음",
-     "then": "다음 주 초 흐름까지 판단 보류"
+     "if": "원/달러 1,330원 이상으로 급등",
+     "so": "외국인 이탈 가속",
+     "then": "방어 관점 강화"
     }
    ],
-   "talk": "손님이 물으면: \"오늘은 반도체가 끌고 만기 매수가 받쳐서 올랐지만 외국인은 5일째 팔고 있어요. 오늘 밤 미국 물가 발표를 보고 내일 외국인이 돌아오는지 확인한 뒤 움직이셔도 늦지 않습니다.\"",
-   "check": "13:30 뷰('외국인 매도 전환, 동시호가 확인 전까지 중립')는 대체로 맞음. 외국인은 −705억→마감 −4,605억으로 매도가 커졌고 상승폭도 +2.19%→+1.71%로 줄었음. 다만 '+1% 아래 마감' 시나리오까지는 안 가고 5,300선 위에서 마감 — 프로그램 +1.92조가 받쳤음."
+   "talk": "손님이 물으면: \"간밤 미국이 AI 투자 자금 걱정에 3% 가까이 빠져서 오늘은 우리도 약하게 시작할 가능성이 큽니다. 5,300선을 지키는지, 외국인이 매도를 멈추는지 보고 판단하셔도 늦지 않습니다.\"",
+   "check": "직전 뷰(12/10 15:50 '외국인 5일째 매도 — CPI 확인 전까지 중립, 5,300 지지 기준')는 방향 판단을 유보한 점에선 맞았으나, CPI 부합에도 미국이 AI 자금 우려로 급락해 '하향' 시나리오(5,300 시험)에 가까워짐. 10년물은 5%를 넘지 않음(4.92%)."
   },
   "flow": {
    "asof": "2026-12-10 마감 기준",
@@ -1770,7 +1769,7 @@
      "—",
      "",
      "",
-     "12/9 밤 수치 이번 실행에서 확인 못 함. 간밤 미국은 FOMC 25bp 인상 소화하며 보합, 마이크론 +11%·SOXX +3% 이상으로 반도체 반등(참고: 12/9 오전 6시 813.75, −0.85%)"
+     "12/10 밤 종가 이번 실행에서 확인 못 함. 간밤 뉴욕 다우 −3.13%·나스닥 −3.03%, 엔비디아 −5.46%로 약세 출발 압력(EBN '코스피 하방압력', OBC '약세 출발 전망')"
     ],
     [
      "VKOSPI",
@@ -1846,6 +1845,116 @@
  "us": {
   "feed": [
    {
+    "t": "2026-12-11 06:13",
+    "c": "시장",
+    "tags": [
+     "미국",
+     "반도체",
+     "AI"
+    ],
+    "hot": true,
+    "h": "뉴욕 급락: 다우 −3.13%(−1,587p), S&P500 −2.91%, 나스닥 −3.03%, 러셀2000 −2.99%",
+    "s": [
+     "다우 49,148.59, S&P500 7,046.57, 나스닥 23,334.34 — 물가·긴축·AI 자금 우려 '삼중고'(이투데이)",
+     "VIX 26.23(+5.50), 금 3,713.10달러(−2.33%), 10년물 4.92~4.93%로 소폭 하락",
+     "애플·알파벳·엔비디아 시총 각 1,000억달러 이상 증발(Vista)"
+    ],
+    "pb": "하락 원인이 금리만이 아니라 AI 데이터센터 자금 문제라는 점을 먼저 설명",
+    "src": [
+     [
+      "이투데이",
+      "https://www.etoday.co.kr/news/view/2659629"
+     ],
+     [
+      "블록미디어",
+      "https://www.blockmedia.co.kr/archives/1177682"
+     ],
+     [
+      "Vista Partners",
+      "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     ]
+    ]
+   },
+   {
+    "t": "2026-12-11 06:10",
+    "c": "뉴스",
+    "tags": [
+     "미국",
+     "AI",
+     "반도체"
+    ],
+    "hot": true,
+    "h": "엔스케일, 웨스트버지니아 AI 데이터센터 건설 일시 중단… AI 인프라주 동반 급락",
+    "s": [
+     "엔비디아 투자처 엔스케일이 자금조달 문제로 '관리된 감속' 착수, 앤트로픽 약 450억달러 약정에 의문(Vista·블룸버그 인용)",
+     "캐터필러 −6% 이상, 네비우스 약 −7%, 코어위브 −3%, AMD 약 −6%(블록미디어)",
+     "오라클 부도보험(CDS) 비용이 정크본드 평균 가산금리를 넘어섬(Vista)"
+    ],
+    "pb": "AI 수요보다 '돈줄' 문제 — 국내 AI 전력·반도체 장비주도 같은 논리로 흔들릴 수 있음",
+    "src": [
+     [
+      "블록미디어",
+      "https://www.blockmedia.co.kr/archives/1177682"
+     ],
+     [
+      "Vista Partners",
+      "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     ]
+    ]
+   },
+   {
+    "t": "2026-12-11 06:05",
+    "c": "뉴스",
+    "tags": [
+     "미국",
+     "반도체",
+     "AI"
+    ],
+    "h": "엔비디아 −5.46%, 연중 저점 근처… 지연된 10-Q에 SEC·법무부 조사 공시",
+    "s": [
+     "10-Q 위험요인에 'CEO 젠슨 황 상실' 명시, SEC·DOJ 조사 공개(Vista)",
+     "젠슨 황 하원 정보위 비공개 출석, '심각한 개인적 실수' 언급",
+     "인텔 −7.42%, 샌디스크 −8.54%, 마이크론 −3.97%(이투데이)"
+    ],
+    "pb": "10-Q는 제출돼 불확실성 하나는 해소됐지만 조사 리스크가 공식화된 점을 함께 설명",
+    "src": [
+     [
+      "이투데이",
+      "https://www.etoday.co.kr/news/view/2659629"
+     ],
+     [
+      "Vista Partners",
+      "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     ]
+    ]
+   },
+   {
+    "t": "2026-12-10 22:30",
+    "c": "매크로",
+    "tags": [
+     "미국",
+     "매크로",
+     "채권"
+    ],
+    "h": "미 11월 CPI 예상 부합: 전년비 3.7%, 전월비 −0.1%, 근원 2.9%… 그래도 1월 인상 확률 80%",
+    "s": [
+     "근원 전월비 +0.2%, 에너지 −4.6%(휘발유 −8.6%), 주거비 +0.4%(Vista)",
+     "CME 페드워치 1월 인상 확률 76%→80%(EBN)",
+     "연준 9일 25bp 인상(4.00~4.25%), 내년 말 금리 전망 중간값 4.1%→4.6%"
+    ],
+    "pb": "물가가 예상대로여도 연준은 더 올릴 수 있다는 게 시장의 판단 — 금리 인하 기대는 아직 이르다고 안내",
+    "src": [
+     [
+      "Vista Partners",
+      "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     ],
+     [
+      "EBN",
+      "https://www.ebn.co.kr/news/articleView.html?idxno=1734384"
+     ]
+    ]
+   },
+   {
     "t": "2026-12-10 06:40",
     "c": "시장",
     "tags": [
@@ -1864,33 +1973,6 @@
      [
       "Vista Partners",
       "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
-     ]
-    ]
-   },
-   {
-    "t": "2026-12-10 04:00",
-    "c": "매크로",
-    "tags": [
-     "미국",
-     "매크로",
-     "채권"
-    ],
-    "hot": true,
-    "h": "연준 25bp 만장일치 인상(4.00~4.25%)… 점도표 2027년 최소 2회 추가 인상",
-    "s": [
-     "올해 두 번째 인상, 2026년 마지막 회의. 한 명은 2027년 3회 인상 시사(Vista)",
-     "워시 의장 '물가 안정 달성할 것'·'인플레이션 악화로 보진 않지만 여전히 높다'",
-     "10년물 4.937%(약 −6.7bp)로 5% 아래 복귀, 금 +1.79%(Vista)"
-    ],
-    "pb": "인상 자체보다 '내년에도 2번 더'라는 경로가 중요 — 고금리가 길어질 수 있어 성장주 밸류 부담은 남는다고 설명",
-    "src": [
-     [
-      "Vista Partners",
-      "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
-     ],
-     [
-      "톱스타뉴스 12/9 22:46",
-      "https://www.topstarnews.net/news/articleView.html?idxno=16297592"
      ]
     ]
    },
@@ -1958,6 +2040,62 @@
      [
       "Vista Partners",
       "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+     ]
+    ]
+   },
+   {
+    "t": "2026-12-10 06:10",
+    "c": "뉴스",
+    "tags": [
+     "미국",
+     "반도체",
+     "AI"
+    ],
+    "h": "브로드컴 AI 매출 223억달러(+245%)… FY27 AI 목표 1,150억→1,250억달러 상향",
+    "s": [
+     "4분기 매출 354.4억달러(+97%), 1분기 AI 매출 전망 260억달러, 배당 11% 인상(Yahoo/GuruFocus)",
+     "장중 +6.52%(337달러)까지 올랐으나 장 마감 등락률은 미확인 — 지수 급락 속 상승 마감(Vista)"
+    ],
+    "pb": "AI 반도체 실수요는 견조하다는 반대 근거 — 급락이 수요 훼손 때문은 아니라는 설명에 활용",
+    "src": [
+     [
+      "Yahoo Finance(GuruFocus)",
+      "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-jump-6-52-175755643.html"
+     ],
+     [
+      "Vista Partners",
+      "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     ],
+     [
+      "EBN",
+      "https://www.ebn.co.kr/news/articleView.html?idxno=1734384"
+     ]
+    ]
+   },
+   {
+    "t": "2026-12-10 04:00",
+    "c": "매크로",
+    "tags": [
+     "미국",
+     "매크로",
+     "채권"
+    ],
+    "hot": true,
+    "h": "연준 25bp 만장일치 인상(4.00~4.25%)… 점도표 2027년 최소 2회 추가 인상",
+    "s": [
+     "올해 두 번째 인상, 2026년 마지막 회의. 한 명은 2027년 3회 인상 시사(Vista)",
+     "워시 의장 '물가 안정 달성할 것'·'인플레이션 악화로 보진 않지만 여전히 높다'",
+     "10년물 4.937%(약 −6.7bp)로 5% 아래 복귀, 금 +1.79%(Vista)"
+    ],
+    "pb": "인상 자체보다 '내년에도 2번 더'라는 경로가 중요 — 고금리가 길어질 수 있어 성장주 밸류 부담은 남는다고 설명",
+    "src": [
+     [
+      "Vista Partners",
+      "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+     ],
+     [
+      "톱스타뉴스 12/9 22:46",
+      "https://www.topstarnews.net/news/articleView.html?idxno=16297592"
      ]
     ]
    },
@@ -2464,26 +2602,6 @@
       "https://kbthink.com/investment/today-pick/2612/261204-1.html"
      ]
     ]
-   },
-   {
-    "t": "2026-12-04 06:30",
-    "tags": [
-     "미국",
-     "반도체"
-    ],
-    "h": "뉴욕 마감(12/3): 필라델피아 반도체 +3.90%로 10,000선 회복, 다우 7연승 종료",
-    "s": [
-     "S&P500 7,405.98(+0.06%), 나스닥 24,773.02(+0.34%), 다우 51,156.87(−0.20%)",
-     "빅테크의 양자내성암호 업그레이드 촉구에 사이버보안주 급등"
-    ],
-    "pb": "하루 뒤 −6.4%로 반납. 반도체 지수의 하루 변동폭이 커진 구간이라는 점을 손님 설명에 활용",
-    "src": [
-     [
-      "TechFlow",
-      "https://www.techflowpost.com/ko-KR/article/35926/us-stocks-dec-4-philly-semi-up-3-9pct-cyber-stocks-soar-dow-ends-7-streak"
-     ]
-    ],
-    "c": "시장"
    }
   ],
   "cal": [
@@ -2538,8 +2656,8 @@
     "tm": "미국",
     "lv": 3,
     "ev": "엔비디아 10-Q 연장 제출 기한",
-    "nt": "제출 여부와 이사회 조사 결론 공시 주목",
-    "src": "https://nglobenews.com/ko/article/us-nvidia-10q-delay-material-weakness-2026-12-05"
+    "nt": "결과: 제출 — SEC·법무부 조사, CEO 상실 위험요인 기재",
+    "src": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
    },
    {
     "d": "2026-12-10",
@@ -2556,8 +2674,8 @@
     "tm": "06:00경",
     "lv": 3,
     "ev": "브로드컴·어도비 실적(9일 장후)",
-    "nt": "AI 맞춤형 반도체 수요가 꺾였는지 확인하는 첫 실적",
-    "src": "https://t.me/s/ehdwl?before=999999"
+    "nt": "결과: AI 매출 223억달러(+245%), FY27 AI 목표 1,250억달러로 상향",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-jump-6-52-175755643.html"
    },
    {
     "d": "2026-12-10",
@@ -2565,8 +2683,8 @@
     "tm": "22:30",
     "lv": 3,
     "ev": "미국 11월 CPI",
-    "nt": "예상보다 높으면 추가 긴축 우려",
-    "src": "https://stockmarkethours.org/ko/market-moving-events"
+    "nt": "결과: 3.7%(예상 부합), 근원 2.9%·전월비 +0.2% — 그래도 1월 인상 확률 80%",
+    "src": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
    },
    {
     "d": "2026-12-10",
@@ -2574,8 +2692,8 @@
     "tm": "미국",
     "lv": 3,
     "ev": "젠슨 황 하원 정보위 비공개 출석(9일 현지)",
-    "nt": "추가 의혹 제기 여부가 AI 투자 심리 변수",
-    "src": "https://t.me/s/ehdwl?before=999999"
+    "nt": "'심각한 개인적 실수' 언급, 10-Q에 SEC·DOJ 조사 공시",
+    "src": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
    },
    {
     "d": "2026-12-10",
@@ -2641,6 +2759,15 @@
     "src": "https://www.schwab.com/learn/story/stock-market-update-open"
    },
    {
+    "d": "2026-12-16",
+    "w": "수",
+    "tm": "미국",
+    "lv": 2,
+    "ev": "앤트로픽 약 3억300만주(유통주식 21%) 매도 가능 시작(15일 현지)",
+    "nt": "보호예수 해제 물량 출회 여부",
+    "src": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   },
+   {
     "d": "2026-12-17",
     "w": "목",
     "tm": "06:00경",
@@ -2678,24 +2805,24 @@
    }
   ],
   "idx": {
-   "asof": "12/09(현지) 마감 기준",
+   "asof": "12/10(현지) 마감 기준",
    "rows": [
     [
      "S&P500",
-     "7,258.07",
-     "+0.01%",
-     "up"
+     "7,046.57",
+     "−2.91%",
+     "dn"
     ],
     [
      "나스닥",
-     "24,063.38",
-     "+0.16%",
-     "up"
+     "23,334.34",
+     "−3.03%",
+     "dn"
     ],
     [
      "다우",
-     "50,735.17",
-     "−0.01%",
+     "49,148.59",
+     "−3.13%",
      "dn"
     ],
     [
@@ -2706,15 +2833,15 @@
     ],
     [
      "러셀2000",
-     "2,734.86",
-     "+0.68%",
-     "up"
+     "2,653.03",
+     "−2.99%",
+     "dn"
     ],
     [
      "금",
-     "$3,864.90",
-     "+1.79%",
-     "up"
+     "$3,713.10",
+     "−2.33%",
+     "dn"
     ],
     [
      "미국채 2년",
@@ -2724,8 +2851,8 @@
     ],
     [
      "미국채 10년",
-     "4.937%",
-     "−6.7bp",
+     "4.92%",
+     "−3bp",
      "dn"
     ],
     [
@@ -2736,86 +2863,90 @@
     ],
     [
      "WTI",
-     "$82.18",
-     "−0.13%",
+     "$81.91",
+     "−0.12%",
      "dn"
     ]
    ],
    "notes": [
-    "FOMC 25bp 인상(4.00~4.25%), 점도표 2027년 최소 2회 추가 인상",
-    "필라델피아 반도체 종가 미확인 — 반도체 ETF SOXX는 +3% 이상(Vista)",
-    "2년물·달러인덱스 종가 미확인(달러인덱스 9일 개장 전 104.58, Schwab)",
-    "비트코인 50,280달러(+6.07%)"
+    "10년물 출처별 상이: 이투데이 4.92%(−3bp), Vista 4.929%(−0.8bp)",
+    "WTI 출처별 상이: 이투데이 1월물 81.91달러(−0.12%), Vista 81.40달러(−0.74%)",
+    "필라델피아 반도체·2년물·달러인덱스 종가 미확인 — 달러인덱스는 2025년 3월 이후 최고치(Vista)",
+    "비트코인 47,357달러(−5.28%, Vista)"
    ],
    "src": [
     [
-     "Vista Partners",
-     "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+     "이투데이",
+     "https://www.etoday.co.kr/news/view/2659629"
     ],
     [
-     "Schwab(9일 개장 전)",
-     "https://www.schwab.com/learn/story/stock-market-update-open"
+     "Vista Partners",
+     "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    ],
+    [
+     "블록미디어",
+     "https://www.blockmedia.co.kr/archives/1177682"
     ]
    ]
   },
   "view": {
-   "t": "2026-12-10 07:15",
-   "stance": "인상은 소화, 반도체는 숨 돌림 — 오늘 밤 CPI 전까진 중립",
-   "body": "연준이 예상대로 25bp 올리고 내년 추가 인상을 예고했지만 지수는 보합, 10년물은 5% 아래로 내려왔습니다. 마이크론 +11%로 반도체가 반등했으나 브로드컴 실적·엔비디아 10-Q·CPI가 아직 남아 있습니다.",
+   "t": "2026-12-11 07:20",
+   "stance": "AI 돈줄 균열 + 매파 연준 — 반도체·AI 인프라는 경계",
+   "body": "CPI는 예상대로였지만 1월 인상 확률이 80%로 오르고, 엔스케일 데이터센터 건설 중단이 AI 자금 우려에 불을 붙여 3대 지수가 3% 안팎 급락했습니다. 브로드컴 가이던스 상향처럼 수요 지표는 살아 있어, 다음 주 PPI·마이크론 실적까지 수요와 자금 이슈를 나눠 봐야 합니다.",
    "reasons": [
     {
      "k": "악재",
      "steps": [
-      "점도표 2027년 최소 2회 추가 인상, 기준금리 4.00~4.25%(Vista)",
-      "고금리 장기화 경로가 공식화",
-      "성장주·소형주 밸류에이션에 할인율 부담이 계속됨",
-      "금리 하락 반등은 물가 둔화 확인 전까지 제한적일 가능성"
+      "엔스케일, 자금조달 문제로 웨스트버지니아 AI 데이터센터 건설 일시 중단 — 앤트로픽 약 450억달러 약정에 의문(Vista·블록미디어)",
+      "AI 데이터센터 투자의 '돈줄' 우려가 시장 전체로 번짐",
+      "네비우스 약 −7%·캐터필러 −6%·엔비디아 −5.46%로 AI 인프라 전반 급락",
+      "실적이 좋아도 자금조달 뉴스가 AI 주가를 누를 가능성"
      ],
-     "act": "10년물이 5%를 다시 넘는지와 1월 추가 인상 확률 변화를 함께 봄"
+     "act": "코어위브 자금조달 진행·오라클 CDS 등 AI 인프라 신용 지표를 함께 봄"
     },
     {
      "k": "변수",
      "steps": [
-      "10일(현지) 11월 CPI, 컨센서스 헤드라인 3.7%·근원 2.9%(Schwab)",
-      "예상보다 높으면 1월 인상 기대가 커짐",
-      "FOMC 안도 랠리가 하루 만에 되돌려질 수 있음",
-      "오늘 밤 CPI가 이번 주 방향의 실질 분기점"
+      "11월 CPI 3.7%·근원 2.9%로 예상 부합에도 1월 인상 확률 76%→80%(EBN·CME)",
+      "물가 안도가 금리 부담 완화로 이어지지 않음",
+      "은행 ETF 고점 대비 −21%, 러셀2000 −2.99% 등 금리 민감 업종도 약세",
+      "다음 주 PPI·소매판매가 1월 인상 여부의 분기점"
      ],
-     "act": "근원 CPI 전월비 0.2% 상회 여부를 첫 확인 지표로"
+     "act": "15일(현지) PPI 이후 1월 인상 확률이 꺾이는지 확인"
     },
     {
      "k": "받침",
      "steps": [
-      "마이크론 +11.13%·SOXX +3% 이상, VIX 21.73→20.57(Vista)",
-      "나흘 연속 빠지던 반도체에 매수가 돌아옴",
-      "반도체 투매가 일단 멈춘 것으로 풀이",
-      "브로드컴 실적이 무난하면 AI 반도체 반등이 이어질 가능성"
+      "브로드컴 AI 매출 223억달러(+245%), FY27 AI 목표 1,150억→1,250억달러 상향(Yahoo/GuruFocus)",
+      "AI 반도체 실수요 자체는 꺾이지 않았다는 신호",
+      "이번 급락은 수요보다 자금·금리 쪽 충격이라는 해석 가능",
+      "수요 지표가 유지되면 과매도 반등 여지"
      ],
-     "act": "브로드컴 AI 매출 가이던스와 엔비디아 10-Q 제출 확인 여부를 봄"
+     "act": "17일(현지) 마이크론 실적에서 메모리·HBM 수요 유지 여부 확인"
     }
    ],
    "wrong": [
     {
-     "if": "CPI 근원 0.3% 이상 + 10년물 5.05% 위",
-     "so": "추가 긴축 경로 앞당겨질 우려",
-     "then": "중립 → 기술주 보수적 관점으로"
+     "if": "VIX 30 상회 + S&P500 7,000 이탈",
+     "so": "AI 신용 우려가 시장 전체 디레버리징으로 확대",
+     "then": "경계 → 방어 관점으로 낮춤"
     },
     {
-     "if": "엔비디아 10-Q 미제출 또는 재무제표 수정 공시",
-     "so": "AI 대장주 회계 리스크 재부각",
-     "then": "반도체 반등 기대 철회"
+     "if": "엔스케일 자금조달 해결 또는 코어위브 조달 완료 소식",
+     "so": "AI 자금 우려가 개별 기업 이슈로 축소",
+     "then": "반도체 반등 시나리오로 상향"
     },
     {
-     "if": "브로드컴 AI 매출 가이던스 상향 + CPI 예상 부합",
-     "so": "AI 수요·물가 모두 안도",
-     "then": "반도체 주도 반등 시나리오로 상향"
+     "if": "PPI 둔화로 1월 인상 확률 50% 아래",
+     "so": "추가 긴축 부담 완화",
+     "then": "금리 민감주·소형주 반등 관점 추가"
     }
    ],
-   "talk": "손님이 물으면: \"미국이 예상대로 금리를 올렸는데 시장은 크게 흔들리지 않았고, 반도체는 오히려 반등했어요. 다만 오늘 밤 미국 물가 발표가 남아 있어 그 결과를 보고 판단하셔도 늦지 않습니다.\"",
-   "check": "직전 뷰(12/9 07:20 '지수 반등, 반도체 아직 — 경계')는 절반 맞음 — FOMC는 예상대로 인상돼 지수는 보합에 그쳤지만, 반도체는 마이크론 +11%·엔비디아 +2.3%로 반등해 '반도체 아직'은 빗나감. 엔비디아 10-Q 제출은 아직 확인 못 함."
+   "talk": "손님이 물으면: \"미국 물가는 예상대로였는데, AI 데이터센터 한 곳이 돈 문제로 공사를 멈췄다는 소식에 기술주가 크게 빠졌어요. AI 수요 자체가 꺾였다는 신호는 아직 없어서, 다음 주 물가·실적을 보고 판단하셔도 늦지 않습니다.\"",
+   "check": "직전 뷰(12/10 07:15 '인상은 소화, 반도체 숨 돌림 — CPI 전까진 중립')는 빗나감. CPI 부합·브로드컴 가이던스 상향으로 '상향' 조건은 충족됐지만, 엔스케일발 AI 자금 우려와 1월 인상 확률 80%로 다우 −3.13% 급락 — 금리·수요 외 '자금줄' 리스크를 놓쳤음. 10년물은 5% 아래(4.92%) 유지."
   },
   "flow": {
-   "asof": "12/09(현지) 마감 기준",
+   "asof": "12/10(현지) 마감 기준",
    "inv": null,
    "fut": "",
    "vol": [
@@ -2826,72 +2957,88 @@
      "—"
     ]
    ],
-   "volnote": "이번 실행에서 거래량 수치를 찾지 못함 — FOMC 당일이라 발표 직후 거래가 몰렸을 가능성, 확인 필요",
+   "volnote": "이번 실행에서 거래량 수치를 찾지 못함 — 다우 −1,587p 급락·VIX +26%인 날이라 거래가 늘었을 가능성, 확인 필요",
    "top": [
     [
      "크게 오른 종목",
-     "츄이 +27.5%(장초반) · 마이크론 +11.13% · 코인베이스 약 +9% · 스트래티지 약 +8% · 엔비디아 +2.28%"
+     "파라마운트 스카이댄스 약 +8% · 브로드컴 상승(장중 +6.52%, 종가 미확인)"
     ],
     [
      "크게 빠진 종목",
-     "룰루레몬 약 −6~7% · 마이크로소프트 −3.98%"
+     "샌디스크 −8.54% · 인텔 −7.42% · 네비우스 약 −7% · 캐터필러 −6% 이상 · AMD 약 −6% · 엔비디아 −5.46%"
     ]
    ],
    "sectors": [
     {
      "n": "반도체",
-     "d": "up",
-     "c": "SOXX +3% 이상",
-     "w": "마이크론의 자사주 매입 제한 만료·350억달러 이상 매입 승인이 반도체 전반 반등을 이끈 것으로 풀이",
+     "d": "dn",
+     "c": "엔비디아 −5.46%, 인텔 −7.42%",
+     "w": "엔스케일 데이터센터 건설 중단으로 AI 투자 위축 우려가 번지고, 엔비디아 10-Q에서 SEC·법무부 조사가 공식화된 영향으로 풀이",
      "v": "—",
-     "s": "마이크론 +11.13%, 엔비디아 +2.28%, 브로드컴 +1.69%(실적 발표 전)"
+     "s": "엔비디아 −5.46%, 샌디스크 −8.54%, 인텔 −7.42%, AMD 약 −6%, 마이크론 −3.97% / 브로드컴은 실적 호조로 상승"
     },
     {
-     "n": "코인 관련",
-     "d": "up",
-     "c": "비트코인 +6.07%",
-     "w": "비트코인이 5만달러를 회복하며 관련주 동반 급등",
+     "n": "네오클라우드",
+     "d": "dn",
+     "c": "네비우스 약 −7%",
+     "w": "엔스케일이 자금조달 문제로 웨스트버지니아 캠퍼스 건설을 멈추자 AI 데이터센터 자금줄 우려가 관련주 전반으로 확산. 코어위브는 95억달러 조달 계획 발표에도 하락",
      "v": "—",
-     "s": "코인베이스 약 +9%, 스트래티지 약 +8%, 서클 약 +5%"
-    },
-    {
-     "n": "소형주",
-     "d": "up",
-     "c": "러셀2000 +0.68%",
-     "w": "주요 지수 중 가장 강해 금리 인상이 예상 범위였다는 안도로 풀이, 10년물 5% 아래 복귀도 우호적",
-     "v": "—",
-     "s": "러셀2000 2,734.86"
+     "s": "네비우스 약 −7%, 코어위브 −3%, 캐터필러 −6% 이상(현장 전력 공급사)"
     },
     {
      "n": "빅테크",
      "d": "dn",
-     "c": "마이크로소프트 −3.98%",
-     "w": "코파일럿 관련 임원 발언 논란에 전날 급등분을 반납하며 나스닥 상승폭을 제한",
+     "c": "애플·알파벳·엔비디아 시총 각 1,000억달러↑ 증발",
+     "w": "고물가·추가 긴축 경로에 AI 자금 우려가 겹쳐 대형 기술주 전반 매도",
      "v": "—",
-     "s": "마이크로소프트 457.89달러(−3.98%)"
+     "s": "마이크로소프트 −3.56%, 애플 −3.08%, 아마존 −2.97%, 테슬라 −0.33%"
     },
     {
      "n": "금융",
-     "d": "flat",
-     "c": "혼조",
-     "w": "JP모건은 2027년 비용 가이던스(1,160억~1,170억달러) 제시 뒤 +0.7%, 지역은행은 금리 결정 직후 장중 저점",
+     "d": "dn",
+     "c": "KBW 은행 ETF −2%",
+     "w": "금리 인상 지속과 경기 둔화 우려로 은행주 약세, 고점 대비 −21%로 기술적 약세장 진입 직전",
      "v": "—",
-     "s": "JP모건 +0.7%"
+     "s": "인베스코 KBW 은행 ETF −2%"
+    },
+    {
+     "n": "소형주",
+     "d": "dn",
+     "c": "러셀2000 −2.99%",
+     "w": "1월 추가 인상 확률 80%로 높아지며 금리 민감한 소형주가 대형주만큼 하락",
+     "v": "—",
+     "s": "러셀2000 2,653.03"
+    },
+    {
+     "n": "에너지",
+     "d": "flat",
+     "c": "WTI −0.12%, 브렌트 +0.54%",
+     "w": "유조선 피격 소식(공급 차질)과 공급 과잉 우려가 맞서 유가 혼조",
+     "v": "—",
+     "s": "WTI 1월물 81.91달러, 브렌트 2월물 90.18달러"
     }
    ],
    "notes": [
-    "이번 실행에서 텔레그램(사제콩이) 채널은 열지 못해 해석 인용 없음",
-    "츄이는 Vista의 장초반 수치(+27.52%) — 종가 미확인",
-    "룰루레몬 출처별 상이: Vista 시간외 약 −6%, Schwab 장초반 −7%"
+    "텔레그램(사제콩이) 채널은 이번 실행에서 열지 못해 해석 인용 없음",
+    "브로드컴 종가 등락률 미확인(장중 +4.74~6.52%)",
+    "AMD·인텔 수치 출처별 상이(블록미디어 약 −6%·약 −7%, 이투데이 인텔 −7.42%)"
    ],
    "src": [
     [
-     "Vista Partners",
-     "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+     "이투데이",
+     "https://www.etoday.co.kr/news/view/2659629"
     ],
     [
-     "Schwab(9일 개장 전)",
-     "https://www.schwab.com/learn/story/stock-market-update-open"
+     "블록미디어",
+     "https://www.blockmedia.co.kr/archives/1177682"
+    ],
+    [
+     "Vista Partners",
+     "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    ],
+    [
+     "Yahoo Finance(GuruFocus)",
+     "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-jump-6-52-175755643.html"
     ]
    ]
   },
@@ -3037,87 +3184,141 @@
       "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
      ]
     ]
+   },
+   {
+    "d": "2026-12-10",
+    "l": {
+     "강세 업종": [],
+     "약세 업종": [
+      "반도체",
+      "네오클라우드",
+      "빅테크",
+      "금융",
+      "소형주"
+     ],
+     "크게 오른 종목": [
+      "파라마운트 스카이댄스",
+      "브로드컴"
+     ],
+     "크게 빠진 종목": [
+      "샌디스크",
+      "인텔",
+      "네비우스",
+      "캐터필러",
+      "AMD",
+      "엔비디아"
+     ]
+    },
+    "src": [
+     [
+      "이투데이",
+      "https://www.etoday.co.kr/news/view/2659629"
+     ],
+     [
+      "블록미디어",
+      "https://www.blockmedia.co.kr/archives/1177682"
+     ],
+     [
+      "Vista Partners",
+      "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     ]
+    ]
    }
   ],
   "movers": {
-   "asof": "12/09(현지) 마감 기준",
+   "asof": "12/10(현지) 마감 기준",
    "groups": [
-    {
-     "k": "크게 오른 종목",
-     "rows": [
-      {
-       "n": "츄이",
-       "c": "+27.5%(장초반)",
-       "a": "—",
-       "w": "3분기 순매출 +8.3%(33.8억달러)·조정 EPS 0.39달러, 자사주 매입 12.5억달러 추가"
-      },
-      {
-       "n": "마이크론",
-       "c": "+11.13%",
-       "a": "739.08달러",
-       "w": "CHIPS법 관련 자사주 매입 제한 만료, 매입 한도 350억달러 이상으로 확대"
-      },
-      {
-       "n": "코인베이스",
-       "c": "약 +9%",
-       "a": "—",
-       "w": "비트코인 +6.07%로 5만달러 회복"
-      },
-      {
-       "n": "스트래티지",
-       "c": "약 +8%",
-       "a": "—",
-       "w": "비트코인 급반등"
-      },
-      {
-       "n": "엔비디아",
-       "c": "+2.28%",
-       "a": "132.82달러",
-       "w": "반도체 동반 반등, 10-Q 기한일(제출 여부 미확인)"
-      }
-     ]
-    },
     {
      "k": "크게 빠진 종목",
      "rows": [
       {
-       "n": "룰루레몬",
-       "c": "약 −6~7%",
+       "n": "샌디스크",
+       "c": "−8.54%",
        "a": "—",
-       "w": "동일매장매출 −13%·가이던스 하향(출처별 상이)"
+       "w": "AI 데이터센터 투자 위축 우려에 메모리·스토리지주 동반 급락"
       },
       {
-       "n": "마이크로소프트",
-       "c": "−3.98%",
-       "a": "457.89달러",
-       "w": "코파일럿 관련 임원 발언 논란, 전날 +3.8% 반납"
+       "n": "인텔",
+       "c": "−7.42%",
+       "a": "—",
+       "w": "반도체 전반 매도 속 낙폭 확대"
+      },
+      {
+       "n": "네비우스",
+       "c": "약 −7%",
+       "a": "—",
+       "w": "엔스케일 데이터센터 건설 중단으로 네오클라우드 자금 우려 확산"
+      },
+      {
+       "n": "캐터필러",
+       "c": "−6% 이상",
+       "a": "—",
+       "w": "엔스케일 웨스트버지니아 현장에 전력 설비를 공급할 예정이었음"
+      },
+      {
+       "n": "AMD",
+       "c": "약 −6%",
+       "a": "—",
+       "w": "AI 인프라 투자 둔화 우려에 반도체 동반 하락"
+      },
+      {
+       "n": "엔비디아",
+       "c": "−5.46%",
+       "a": "—",
+       "w": "지연된 10-Q에서 SEC·법무부 조사 공시, 연중 저점 근처"
+      }
+     ]
+    },
+    {
+     "k": "크게 오른 종목",
+     "rows": [
+      {
+       "n": "파라마운트 스카이댄스",
+       "c": "약 +8%",
+       "a": "—",
+       "w": "라이트스톰(제임스 캐머런)과 제휴 발표"
+      },
+      {
+       "n": "브로드컴",
+       "c": "상승(장중 +6.52%)",
+       "a": "장중 337달러",
+       "w": "AI 매출 223억달러(+245%), FY27 AI 목표 1,250억달러로 상향"
       }
      ]
     }
    ],
    "notes": [
-    "브로드컴·어도비 장후 실적 반응은 이번 실행에서 확인 못 함"
+    "급락장이라 상승 종목이 거의 없었음",
+    "브로드컴 종가 등락률 미확인"
    ],
    "src": [
     [
-     "Vista Partners",
-     "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+     "이투데이",
+     "https://www.etoday.co.kr/news/view/2659629"
     ],
     [
-     "Schwab(9일 개장 전)",
-     "https://www.schwab.com/learn/story/stock-market-update-open"
+     "블록미디어",
+     "https://www.blockmedia.co.kr/archives/1177682"
+    ],
+    [
+     "Vista Partners",
+     "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    ],
+    [
+     "Yahoo Finance(GuruFocus)",
+     "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-jump-6-52-175755643.html"
     ]
    ]
   },
   "mood": {
-   "asof": "12/09(현지) 마감 기준",
+   "asof": "12/10(현지) 마감 기준",
    "rows": [
     [
      "VIX",
-     "20.57",
-     "−1.26",
-     "dn",
-     "12/9 마감. FOMC 소화로 사흘째 하락했지만 아직 20 위 — CPI 앞 경계 잔존"
+     "26.23",
+     "+5.50",
+     "up",
+     "12/10 마감. 하루 +26.5%로 올해 손꼽히는 급등 — 공포 확대, 25 위는 단기 변동성 경계 구간"
     ],
     [
      "CNN 공포탐욕지수",
@@ -3130,7 +3331,11 @@
    "src": [
     [
      "Vista Partners",
-     "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+     "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    ],
+    [
+     "블록미디어",
+     "https://www.blockmedia.co.kr/archives/1177682"
     ]
    ]
   }
